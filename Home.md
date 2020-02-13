@@ -6,12 +6,13 @@
 
 [Configuring nEMU](https://github.com/nemuTUI/nemu/wiki/Configuring-nEMU)
 
-[Installing/Importing VMs](https://github.com/nemuTUI/nemu/wiki/Building-from-sources)
+[Installing/Importing VMs](https://github.com/nemuTUI/nemu/wiki/Installing-Importing-VMs)
 
 [Configuring VMs](https://github.com/nemuTUI/nemu/wiki/Configuring-VMs)
 
 [Configuring network](https://github.com/nemuTUI/nemu/wiki/Configuring-network)
 
+[Contributing](https://github.com/nemuTUI/nemu/wiki/Contributing)
 
 
 
