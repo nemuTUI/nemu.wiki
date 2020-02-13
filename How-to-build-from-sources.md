@@ -1,4 +1,4 @@
-## Getting latest release (you can change release to master at your own risk)
+## Getting latest release
 
 1. $ git clone https://github.com/nemuTUI/nemu.git
 2. $ cd nemu
