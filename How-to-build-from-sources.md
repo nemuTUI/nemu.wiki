@@ -1,13 +1,13 @@
 ## Getting latest release
 
-$ git clone https://github.com/nemuTUI/nemu.git
-$ cd nemu
-$ git checkout release
+1. $ git clone https://github.com/nemuTUI/nemu.git
+2. $ cd nemu
+3. $ git checkout release
 
 ## Creating Makefile via CMake
-$ mkdir build
-$ cd build
-$ cmake ../ -D\<option\>\=\<ON\\OFF\>
+1. $ mkdir build
+2. $ cd build
+3. $ cmake ../ -D\<option\>\=\<ON\\OFF\>
 
 ### Possible options
 <details>
@@ -33,8 +33,8 @@ $ cmake ../ -D\<option\>\=\<ON\\OFF\>
 $ make
 
 ## Building and installing RPM package
-$ make package
-\# yum install \<path_to_created_rpm\>
+1. $ make package
+2. \# yum install \<path_to_created_rpm\>
 
 ## Installing via "make install"
 \# make install
