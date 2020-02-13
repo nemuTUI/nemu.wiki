@@ -26,7 +26,7 @@
 <li><b>NM_DEBUG</b> - enables writing debug information to /tmp/nemu_debug.log<\li>
 <li><b>NM_WITH_NETWORK_MAP</b> - enables saving network map as svg (needs graphviz library)<\li>
 <li><b>NM_WITH_DBUS</b> - enables notifications via dbus (needs dbus library)<\li>
-<li><b>NM_SAVEVM_SNAPSHOTS</b> - enables snapshots for VMs ([needs patched qemu](https://github.com/nemuTUI/nemu/wiki/Enabling-snapshots))<\li>
+<li><b>NM_SAVEVM_SNAPSHOTS</b> - enables snapshots for VMs (<a href="https://github.com/nemuTUI/nemu/wiki/Enabling-snapshots">needs patched qemu</a>)<\li>
 </lo>
 </details>
 
