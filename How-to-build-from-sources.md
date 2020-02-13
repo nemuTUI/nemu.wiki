@@ -4,10 +4,11 @@
 2. $ cd nemu
 3. $ git checkout release
 
-## Creating Makefile via CMake
+## Building
 1. $ mkdir build
 2. $ cd build
 3. $ cmake ../ -D\<option\>\=\<ON\\OFF\>
+4. $ make
 
 ### Possible options
 <details>
@@ -28,9 +29,6 @@
 <li><b>NM_SAVEVM_SNAPSHOTS</b> - enables snapshots for VMs (needs patched qemu TODO URL)<\li>
 </lo>
 </details>
-
-## Building
-$ make
 
 ## Building and installing RPM package
 1. $ make package
