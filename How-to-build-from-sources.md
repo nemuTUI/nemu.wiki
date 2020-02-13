@@ -34,5 +34,5 @@
 
 ## Building and installing RPM package
 1. $ make package
-2. # yum install \<path_to_created_rpm\>
+2. \# yum install \<path_to_created_rpm\>
 
