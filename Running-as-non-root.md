@@ -5,8 +5,9 @@
 KERNEL=="kvm", MODE="0660", GROUP="kvm"<br>
 KERNEL=="vhost-net", MODE="0660", GROUP="vhost"<br>
 SUBSYSTEM=="usb", MODE="0664", GROUP="usb"<br>
-SUBSYSTEM=="macvtap", MODE="0660", GROUP="vhost"
+SUBSYSTEM=="macvtap", MODE="0660", GROUP="vhost"<br>
 </details>
+
 2. \# udevadm control --reload-rules && udevadm trigger
 
 ## Add user to udev groups and set capabilities for nEMU executable
