@@ -14,6 +14,8 @@ SUBSYSTEM=="macvtap", MODE="0660", GROUP="vhost"
 1. \# /usr/share/nemu/scripts/setup_nemu_nonroot.sh linux \<username\>
 
 ### Or manually
-1. \# gpasswd -a user kvm
-2. \# ls -1 /usr/bin/qemu-system-* | xargs -n1 setcap CAP_NET_ADMIN=ep
-3. \# setcap CAP_NET_ADMIN=ep /usr/bin/nemu
+1. \# gpasswd -a \<username\> kvm
+2. \# gpasswd -a \<username\> vhost
+3. \# gpasswd -a \<username\> usb
+4. \# ls -1 /usr/bin/qemu-system-* | xargs -n1 setcap CAP_NET_ADMIN=ep
+5. \# setcap CAP_NET_ADMIN=ep /usr/bin/nemu
