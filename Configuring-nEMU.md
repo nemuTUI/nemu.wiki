@@ -2,56 +2,37 @@
 * location - $HOME/.nemu.cfg
 
 ## Syntax
-[section]
-parameter_1 = value_1
+[section_1]\
+\# Comment\
+parameter_1 = value_1\
+parameter_2 = value_2\
+[section_2]\
+parameter_3 = value_3\
+...
+
+## Parameters
 
 ### [main]
-vmdir - path for virtual machines storage directory
+* vmdir - path for virtual machines storage directory
+* db - path to database file
+* hl_color - highlight color of running VM's ([from xterm-256 colors in HEX](https://jonasjacek.github.io/colors/))
 
-# path to database file.
-db = /home/boris/.nemu.db
+### [viewer]
+* spice_default - remote viewer default protocol (1 - spice, 0 - vnc)
+* vnc_bin - vnc client path
+* vnc_args - vnc client args (%t - title, %p - port)
+* spice_bin - spice client path.
+* spice_args - spice client args (%t - title, %p - port)
+* listen_any - listen for vnc|spice connections (0 - only localhost, 1 - any address)
 
-# override highlight color of running VM's. Example:
-# hl_color = 00afd7
+### [qemu]
+* targets - comma separated QEMU system targets installed (e.g. x86_64)
+* enable_log - Log last QEMU command (0 - disabled, 1 - enabled)
+* log_cmd - Log path
 
-[viewer]
-# default protocol (1 - spice, 0 - vnc)
-spice_default = 1
+### [nemu-monitor]
+* autostart - Auto start monitoring daemon (0 - disabled, 1 - enabled)
+* pid - Monitoring daemon pid file path
+* dbus_enabled - Enables D-Bus feature (0 - disabled, 1 - enabled)
+* dbus_timeout - D-Bus message timeout (ms)
 
-# vnc client path.
-vnc_bin = /usr/bin/vncviewer
-
-# vnc client args (%t - title, %p - port)
-vnc_args = :%p
-
-# spice client path.
-spice_bin = /usr/bin/remote-viewer
-
-# spice client args (%t - title, %p - port)
-spice_args = --title %t spice://127.0.0.1:%p
-
-# listen for vnc|spice connections (0 - only localhost, 1 - any address)
-listen_any = 0
-
-[qemu]
-# comma separated QEMU system targets installed.
-targets = x86_64
-
-# Log last QEMU command.
-enable_log = 1
-
-# Log path.
-log_cmd = /tmp/qemu_last_cmd.log
-
-[nemu-monitor]
-# Auto start monitoring daemon
-autostart = 1
-
-# Monitoring daemon pid file
-pid = /tmp/nemu-monitor.pid
-
-# Enable D-Bus feature
-dbus_enabled = 1
-
-# Message timeout (ms)
-dbus_timeout = 2000
