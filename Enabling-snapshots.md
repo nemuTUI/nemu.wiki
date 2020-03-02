@@ -3,8 +3,8 @@ Therefor to be able to use snapshots in nEMU you will need to build QEMU from so
 
 ## Uninstall QEMU, if you installed it via packet manager
 Depends on distributive you use, common cases:
-* # yum remove qemu
-* # apt remove qemu
+* \# yum remove qemu
+* \# apt remove qemu
 * etc...
 
 ## Getting QEMU sources
@@ -18,4 +18,4 @@ Depends on distributive you use, common cases:
 3. $ make
 
 ## Install QEMU
-1. # make install
+1. \# make install
