@@ -8,7 +8,7 @@
 
 [Configuring nEMU](https://github.com/nemuTUI/nemu/wiki/Configuring-nEMU)
 
-[Installing/Importing VMs](https://github.com/nemuTUI/nemu/wiki/Installing-Importing-VMs)
+[Installing\Importing VMs](https://github.com/nemuTUI/nemu/wiki/Installing%5CImporting-VMs)
 
 [Configuring VMs](https://github.com/nemuTUI/nemu/wiki/Configuring-VMs)
 
