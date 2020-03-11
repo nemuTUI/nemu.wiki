@@ -23,12 +23,21 @@
 <details>
 <summary>Turned OFF by default</summary>
 <lo>
-<li><b>NM_DEBUG</b> - enables writing debug information to /tmp/nemu_debug.log<\li>
 <li><b>NM_WITH_NETWORK_MAP</b> - enables saving network map as svg (needs graphviz library)<\li>
 <li><b>NM_WITH_DBUS</b> - enables notifications via dbus (needs dbus library)<\li>
 <li><b>NM_SAVEVM_SNAPSHOTS</b> - enables snapshots for VMs (<a href="https://github.com/nemuTUI/nemu/wiki/Enabling-snapshots">needs patched qemu</a>)<\li>
 </lo>
 </details>
+
+
+<details>
+<summary>Additional build options</summary>
+<lo>
+<li><b>CMAKE_BUILD_TYPE=Debug</b> - build with debug info<\li>
+<li><b>CMAKE_INSTALL_PREFIX=/usr</b> - install to /usr instead of /usr/local<\li>
+</lo>
+</details>
+
 
 ## Building and installing RPM package
 1. $ make package
