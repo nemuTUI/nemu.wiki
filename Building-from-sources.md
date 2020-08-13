@@ -40,6 +40,7 @@
 
 
 ## Building and installing RPM package
+0. Build with -DCMAKE_INSTALL_PREFIX=/usr
 1. $ make package
 2. \# yum install \<path_to_created_rpm\>
 
