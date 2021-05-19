@@ -1,6 +1,8 @@
 nEMU is able to manage VMs snapshots, but this feature needs patched QEMU (added {save|load|del}vm qmp commands).
 Therefor to be able to use snapshots in nEMU you will need to build QEMU from source.
 
+_Since QEMU 6.0.0 {save|load|del}vm qmp commands were added. Our patch is no longer needed, but this API is only supported since nEMU version X.X.X_
+
 ## Uninstall QEMU, if you installed it via packet manager
 Depends on distributive you use, common cases:
 * \# yum remove qemu
