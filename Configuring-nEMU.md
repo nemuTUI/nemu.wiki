@@ -17,6 +17,7 @@ parameter_3 = value_3\
 * db - path to database file
 * debug_path - path to debug log file
 * hl_color - highlight color of running VM's ([from xterm-256 colors in HEX](https://jonasjacek.github.io/colors/))
+* cursor_style - change [cursor style](https://terminalguide.namepad.de/seq/csi_sq_t_space/) for nemu
 
 ### [viewer]
 * spice_default - remote viewer default protocol (1 - spice, 0 - vnc)
@@ -29,12 +30,18 @@ parameter_3 = value_3\
 ### [qemu]
 * qemu_bin_path - path to directory, where QEMU binary can be found
 * targets - comma separated QEMU system targets installed (e.g. x86_64)
-* enable_log - Log last QEMU command (0 - disabled, 1 - enabled)
-* log_cmd - Log path
+* enable_log - log last QEMU command (0 - disabled, 1 - enabled)
+* log_cmd - log path
 * snapshot_timeout - QMP snapshot command timeout (s)
 
 ### [nemu-monitor]
 * autostart - Auto start monitoring daemon (0 - disabled, 1 - enabled)
-* pid - Monitoring daemon pid file path
-* dbus_enabled - Enables D-Bus feature (0 - disabled, 1 - enabled)
-* dbus_timeout - D-Bus message timeout (ms)
+* sleep - daemon sleep interval (ms) (default: 1000)
+* pid - monitoring daemon pid file path
+* dbus_enabled - enables D-Bus feature (0 - disabled, 1 - enabled)
+* remote_control - enable remote control via [nemu-droid](https://github.com/nemuTUI/nemu-droid) (default: disabled)
+* remote_port - remote control port (default: 20509)
+* remote_tls_cert - path to remote control public certificate
+* remote_tls_key - path to remote control private key
+* remote_salt - remote control password salt
+* remote_hash - remote control "password+salt" sha256 hash
