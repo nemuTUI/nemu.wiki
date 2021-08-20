@@ -23,9 +23,12 @@
 <details>
 <summary>Turned OFF by default</summary>
 <lo>
-<li><b>NM_WITH_NETWORK_MAP</b> - enables saving network map as svg (needs graphviz library)<\li>
-<li><b>NM_WITH_DBUS</b> - enables notifications via dbus (needs dbus library)<\li>
-<li><b>NM_SAVEVM_SNAPSHOTS</b> - enables snapshots for VMs (<a href="https://github.com/nemuTUI/nemu/wiki/Enabling-snapshots">needs patched qemu</a>)<\li>
+<li><b>NM_WITH_NETWORK_MAP</b> - enables saving network map as svg (requires graphviz library, linux only)<\li>
+<li><b>NM_WITH_DBUS</b> - enables notifications via dbus (requires dbus library)<\li>
+<li><b>NM_WITH_REMOTE</b> - enables remote control via <a href="https://github.com/nemuTUI/nemu-droid">nemu-droid</a> (requires openssl library)<\li>
+<li><b>NM_WITH_UNICODE_GLYPHS</b> - enables unicode glyphs<\li>
+<li><b>NM_WITH_QEMU</b> - build with embedded QEMU (requires everything needed for QEMU build)<\li>
+<li><b>NM_WITH_NCURSES</b> - build with statically linked and build from scratch ncurses<\li>
 </lo>
 </details>
 
@@ -44,7 +47,7 @@
 1. $ make package
 2. \# yum install \<path_to_created_rpm\>
 
-## Installing via "make install"
+## Installing via "make install" (DON'T USE PLEASE)
 \# make install
 
 ## Uninstalling via "make install"
