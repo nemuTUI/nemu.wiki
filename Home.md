@@ -7,3 +7,5 @@
 [Configuring nEMU](https://github.com/nemuTUI/nemu/wiki/Configuring-nEMU)
 
 [Configuring network](https://github.com/nemuTUI/nemu/wiki/Configuring-network)
+
+[Enabling snapshots (qemu < 6.0.0)](https://github.com/nemuTUI/nemu/wiki/Enabling-snapshots-(QEMU-older-than-6.0.0))
