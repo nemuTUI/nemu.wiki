@@ -8,7 +8,7 @@
 1. $ mkdir build
 2. $ cd build
 3. $ cmake ../ -D\<option\>\=\<ON\\OFF\>
-4. $ make
+4. $ cmake --build .
 
 ### Possible options
 <details>
